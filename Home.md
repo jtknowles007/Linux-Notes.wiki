@@ -4,7 +4,7 @@ This repository is a place for me to keep notes about my Linux learning experien
 
 Now that I have some free time and my oldest is diving into Linux with me, I'm going to give it a proper try.  As I move along, I'll keep my notes here.  Hopefully I can learn from others who may take a peek, or even help someone who is trying to figure it out as well.
 
-I'm looking forward the journey. ☺️ 
+I'm looking forward the journey. :relaxed:
 
 Thanks for stopping by.
 
